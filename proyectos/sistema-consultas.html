@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Sistema de Consultas del BCH - Anthony Sanchez</title>
+  <meta name="description" content="Aplicación web sobre DuckDB y Parquet para que los economistas del Banco Central de Honduras consulten balances bancarios, indicadores, la central de riesgos y series macroeconómicas sin programar.">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="../assets/css/main.css?v=2" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+  <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="header-container d-flex flex-column align-items-start">
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="../index.html#hero"><i class="bi bi-house navicon"></i>Inicio</a></li>
+          <li><a href="../index.html#about"><i class="bi bi-person navicon"></i> Sobre Mí</a></li>
+          <li><a href="../index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resumen</a></li>
+          <li><a href="../index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Portafolio</a></li>
+          <li><a href="../index.html#skills"><i class="bi bi-tools navicon"></i> Habilidades</a></li>
+          <li><a href="../index.html#contact"><i class="bi bi-envelope navicon"></i> Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="social-links text-center">
+        <a href="https://www.linkedin.com/in/anthonysanchez98/" target="_blank" rel="noopener" class="linkedin" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:ar9829415@gmail.com" class="email" aria-label="Correo"><i class="bi bi-envelope"></i></a>
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Sistema de Consultas del BCH</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../index.html#portfolio">Portafolio</a></li>
+            <li class="current">Sistema de Consultas</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-8">
+            <div class="portfolio-details-slider swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": { "delay": 6000 },
+                  "slidesPerView": "auto",
+                  "pagination": { "el": ".swiper-pagination", "type": "bullets", "clickable": true }
+                }
+              </script>
+              <div class="swiper-wrapper align-items-center">
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-consultas.webp?v=2" class="glightbox" data-gallery="consultas" title="Indicadores financieros: evolución y perfil por banco"><img src="../assets/img/portfolio/shot-consultas.webp?v=2" alt="Indicadores financieros: evolución y perfil por banco"></a></div>
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-consultas-inicio.webp?v=2" class="glightbox" data-gallery="consultas" title="Inicio: cada módulo responde una pregunta"><img src="../assets/img/portfolio/shot-consultas-inicio.webp?v=2" alt="Inicio: cada módulo responde una pregunta" loading="lazy"></a></div>
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-consultas-alertas.webp?v=2" class="glightbox" data-gallery="consultas" title="Alertas de cumplimiento por banco"><img src="../assets/img/portfolio/shot-consultas-alertas.webp?v=2" alt="Alertas de cumplimiento por banco" loading="lazy"></a></div>
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-consultas-balances.webp?v=2" class="glightbox" data-gallery="consultas" title="Balances: consulta rápida de cuentas"><img src="../assets/img/portfolio/shot-consultas-balances.webp?v=2" alt="Balances: consulta rápida de cuentas" loading="lazy"></a></div>
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-consultas-sql.webp?v=2" class="glightbox" data-gallery="consultas" title="SQL libre sobre las tablas del sistema"><img src="../assets/img/portfolio/shot-consultas-sql.webp?v=2" alt="SQL libre sobre las tablas del sistema" loading="lazy"></a></div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+            <p class="detail-note"><i class="bi bi-info-circle"></i> Por confidencialidad, las cifras de las capturas son ficticias y los bancos aparecen como «Banco A», «Banco B»… Haga clic en una captura para ampliarla.</p>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
+              <h3>Información del proyecto</h3>
+              <ul>
+                <li><strong>Categoría</strong> Bases de datos · Aplicación web</li>
+                <li><strong>Institución</strong> Banco Central de Honduras</li>
+                <li><strong>Rol</strong> Diseño, desarrollo y mantenimiento</li>
+                <li><strong>Año</strong> 2026</li>
+                <li><strong>Tecnologías</strong> Python, Dash, DuckDB, Parquet, pandas, Plotly, python-pptx, PyInstaller</li>
+                <li><strong>Usuarios</strong> Economistas del Departamento de Estabilidad Financiera</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="row mt-5">
+          <div class="col-lg-12">
+            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
+              <h2>Una pregunta, un clic, un resultado exportable</h2>
+              <p>
+                La información para supervisar el sistema bancario estaba repartida: balances mensuales en libros de Excel por banco, la Central de Información Crediticia en Oracle con cientos de millones de registros, los libros del índice de adecuación de capital y del calce de monedas, y las series macroeconómicas en tres portales distintos. Responder «¿cómo va la mora de los bancos sistémicos?» exigía saber dónde estaba cada dato y, muchas veces, escribir código.
+              </p>
+              <p>
+                Desarrollé una aplicación web que reúne todo eso sobre DuckDB y archivos Parquet. Cada módulo responde una pregunta concreta; el resultado se ve en gráfico y tabla y se exporta a Excel, CSV o Parquet. Quien domina SQL tiene un espacio para cruzar las tablas por su cuenta. Se distribuye como un ejecutable de Windows que no necesita Python: lee las bases del servidor y trabaja sobre una copia local.
+              </p>
+
+              <div class="features mt-4">
+                <h3>Siete módulos</h3>
+                <div class="row gy-4">
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-graph-up"></i>
+                      <h4>Indicadores</h4>
+                      <p>23 indicadores financieros en seis categorías (solvencia, liquidez, calidad crediticia…), con su fórmula visible, perfil por banco y resumen estadístico del período.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-exclamation-triangle"></i>
+                      <h4>Alertas</h4>
+                      <p>Índice de adecuación de capital, apalancamiento y calce de moneda de cada banco frente a sus umbrales, con historial y filtro de incumplimientos.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-table"></i>
+                      <h4>Balances</h4>
+                      <p>Saldos por cuenta, banco o grupo, mensuales, semanales o diarios; un constructor visual de consultas con filtros, agrupaciones, pivote y columnas calculadas.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-globe-americas"></i>
+                      <h4>Variables macro</h4>
+                      <p>Series del BCH, del Banco Mundial y de la CNBS en un solo buscador, con variaciones y marca automática de movimientos bruscos.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-pie-chart"></i>
+                      <h4>CIC y panel mensual</h4>
+                      <p>La cartera de crédito por banco, sector o moneda, y un panel que une crédito, economía e indicadores en una tabla mensual lista para analizar.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-code-slash"></i>
+                      <h4>SQL libre</h4>
+                      <p>SELECT, WITH y PIVOT sobre todas las tablas de la sesión, con esquema de variables, cancelación y exportación completa.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Details Section -->
+
+    <!-- Flow Section -->
+    <section id="flujo" class="flujo section light-background">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>El flujo</h2>
+        <p>De dónde sale cada dato y en qué termina: el diagrama que la aplicación muestra en su página de inicio.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <p class="flujo-intro">Las fuentes institucionales y externas pasan por una preparación que valida antes de publicar; las bases quedan en el servidor como Parquet, cada ejecutable trabaja sobre su copia local, la metodología define cómo se calcula cada indicador y de ahí salen los módulos y sus productos. <strong>Pase el mouse sobre cualquier caja</strong> (o tóquela en el teléfono) para resaltar todo lo que la alimenta y todo lo que ella alimenta.</p>
+
+        <div class="flujo-leyenda" id="flujo-leyenda"></div>
+        <p class="flujo-ayuda"><i class="bi bi-arrow-left-right"></i> Desplace el diagrama hacia los lados para recorrerlo. Haga clic en una caja para fijar el resaltado.</p>
+        <div class="flujo-mapa">
+          <svg id="flujo-svg" data-flujo="consultas" role="img" aria-label="Diagrama del flujo de datos del Sistema de Consultas, de las fuentes a las salidas"></svg>
+        </div>
+
+        <div class="row gy-4 mt-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>1</span><h4>Origen</h4><p>Balances mensuales de los bancos, diccionarios de cuentas, libros del IAC y de calces, la Central de Información Crediticia y tres fuentes externas: el API del BCH, el Banco Mundial y los datos abiertos de la CNBS.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>2</span><h4>Preparación</h4><p>Scripts de administrador que validan antes de publicar, consolidan y homologan la central de riesgos, y descargan las series con una copia local por si no hay internet.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>3</span><h4>Servidor</h4><p>Bases en Parquet compartidas por los departamentos, con respaldo de la publicación anterior. La de crédito tiene unos 292 millones de filas.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>4</span><h4>Copia local</h4><p>Cada ejecutable trabaja sobre una copia en el equipo del usuario, que se actualiza con un botón. Así las consultas no dependen de la red.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>5</span><h4>Metodología</h4><p>Las fórmulas oficiales de cada indicador con su vigencia, las versiones que el usuario edita, las categorías y los umbrales de alerta.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>6</span><h4>Módulos y salidas</h4><p>Siete módulos que terminan en gráficos, archivos Excel, CSV o Parquet, una presentación en PowerPoint y controles: resumen estadístico y líneas de límite.</p></div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Flow Section -->
+
+    <!-- Modules Section -->
+    <section id="modos" class="portfolio-details section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>En pantalla</h2>
+        <p>De la pregunta al resultado, sin escribir código; y con SQL para quien lo necesite.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-5">
+          <div class="col-lg-6">
+            <a href="../assets/img/portfolio/shot-consultas-alertas.webp?v=2" class="glightbox modo-captura" data-gallery="modos" title="Alertas de cumplimiento por banco"><img src="../assets/img/portfolio/shot-consultas-alertas.webp?v=2" class="img-fluid" alt="Alertas de cumplimiento" loading="lazy"></a>
+            <div class="portfolio-description">
+              <h2 class="mt-4">Alertas de cumplimiento</h2>
+              <p>Una matriz por banco con el índice de adecuación de capital, el apalancamiento y el calce de moneda al corte elegido. Los umbrales tienen vigencia histórica: si la norma cambia, cada mes se evalúa con la regla que regía entonces.</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <a href="../assets/img/portfolio/shot-consultas-sql.webp?v=2" class="glightbox modo-captura" data-gallery="modos" title="SQL libre sobre las tablas del sistema"><img src="../assets/img/portfolio/shot-consultas-sql.webp?v=2" class="img-fluid" alt="SQL libre" loading="lazy"></a>
+            <div class="portfolio-description">
+              <h2 class="mt-4">SQL libre</h2>
+              <p>Un espacio para cruzar balances, crédito, series y panel con SQL de DuckDB. La pantalla muestra hasta 10 000 filas, pero la exportación vuelve a ejecutar la consulta completa y la escribe directo a disco.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Modules Section -->
+
+    <!-- Decisions Section -->
+    <section id="decisiones" class="portfolio-details section light-background">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Decisiones de diseño</h2>
+        <p>Rápido con bases grandes, fiel a la metodología y seguro para compartir.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="portfolio-description">
+          <div class="features">
+            <div class="row gy-4">
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-lightning-charge"></i>
+                      <h4>Exportar 18 millones de filas en 3 segundos</h4>
+                      <p>La exportación usa COPY de DuckDB y no pasa por la memoria del navegador: la tabla completa de balances (18,6 millones de filas) sale en unos 3 s, unos 33 MB en Parquet.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-calendar-range"></i>
+                      <h4>Fórmulas con vigencia</h4>
+                      <p>Un indicador puede cambiar de fórmula en el tiempo; cada mes se calcula con la que regía. Si dos ventanas se traslapan o dejan meses sin fórmula, el sistema avisa y no calcula mal.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-pencil-square"></i>
+                      <h4>Fórmulas editables sin tocar el libro oficial</h4>
+                      <p>El analista puede ver las cuentas de un indicador, editarlas y guardar una versión propia desde un mes dado. Las fórmulas oficiales quedan intactas y se pueden restaurar.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-activity"></i>
+                      <h4>Movimientos bruscos con estadística robusta</h4>
+                      <p>Un cambio se marca en rojo si se aleja al menos tres desviaciones robustas (mediana y MAD) de lo típico y está entre el 2,5 % más fuerte de la serie.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-file-earmark-slides"></i>
+                      <h4>La presentación se arma sola</h4>
+                      <p>Un botón genera el PowerPoint de indicadores financieros con la plantilla institucional y gráficos nativos editables; los textos describen qué pasó y el análisis queda para el economista.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-4">
+                    <div class="feature-item">
+                      <i class="bi bi-shield-lock"></i>
+                      <h4>Seguro para compartir</h4>
+                      <p>Contraseñas guardadas como huella PBKDF2, bloqueo tras cinco intentos fallidos, sesiones aisladas y descargas que solo responden a la sesión que las pidió.</p>
+                    </div>
+                  </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="../index.html#portfolio" class="btn-volver"><i class="bi bi-arrow-left"></i> Volver al portafolio</a>
+        </div>
+      </div>
+
+    </section><!-- /Decisions Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Anthony Sanchez</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/vendor/aos/aos.js"></script>
+  <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="../assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="../assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="../assets/js/i18n.js?v=2"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/flujo.js"></script>
+
+</body>
+
+</html>

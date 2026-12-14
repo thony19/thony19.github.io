@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Balance diario del BCH - Anthony Sanchez</title>
+  <meta name="description" content="Aplicación web en Python que arma cada día el balance del Banco Central de Honduras desde los archivos del correo, lo valida contra el libro oficial y lo presenta en un tablero.">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="../assets/css/main.css?v=2" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+  <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="header-container d-flex flex-column align-items-start">
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="../index.html#hero"><i class="bi bi-house navicon"></i>Inicio</a></li>
+          <li><a href="../index.html#about"><i class="bi bi-person navicon"></i> Sobre Mí</a></li>
+          <li><a href="../index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resumen</a></li>
+          <li><a href="../index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Portafolio</a></li>
+          <li><a href="../index.html#skills"><i class="bi bi-tools navicon"></i> Habilidades</a></li>
+          <li><a href="../index.html#contact"><i class="bi bi-envelope navicon"></i> Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="social-links text-center">
+        <a href="https://www.linkedin.com/in/anthonysanchez98/" target="_blank" rel="noopener" class="linkedin" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:ar9829415@gmail.com" class="email" aria-label="Correo"><i class="bi bi-envelope"></i></a>
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Balance diario del BCH</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../index.html#portfolio">Portafolio</a></li>
+            <li class="current">Balance diario del BCH</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-8">
+            <div class="portfolio-details-slider swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": { "delay": 6000 },
+                  "slidesPerView": "auto",
+                  "pagination": { "el": ".swiper-pagination", "type": "bullets", "clickable": true }
+                }
+              </script>
+              <div class="swiper-wrapper align-items-center">
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-balance.webp?v=2" class="glightbox" data-gallery="balance" title="Tablero para las autoridades: resumen del día"><img src="../assets/img/portfolio/shot-balance.webp?v=2" alt="Tablero: resumen del día"></a></div>
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-balance-reservas.webp?v=2" class="glightbox" data-gallery="balance" title="Tablero: reservas internacionales"><img src="../assets/img/portfolio/shot-balance-reservas.webp?v=2" alt="Tablero: reservas internacionales" loading="lazy"></a></div>
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-reservas.webp?v=2" class="glightbox" data-gallery="balance" title="Tablero: mercado de dinero"><img src="../assets/img/portfolio/shot-reservas.webp?v=2" alt="Tablero: mercado de dinero" loading="lazy"></a></div>
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-balance-proceso.webp?v=2" class="glightbox" data-gallery="balance" title="Modo técnico: revisión de insumos del día"><img src="../assets/img/portfolio/shot-balance-proceso.webp?v=2" alt="Modo técnico: revisión de insumos del día" loading="lazy"></a></div>
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-balance-cuadro1.webp?v=2" class="glightbox" data-gallery="balance" title="Modo técnico: cuadro 1 en formato oficial"><img src="../assets/img/portfolio/shot-balance-cuadro1.webp?v=2" alt="Modo técnico: cuadro 1 en formato oficial" loading="lazy"></a></div>
+                <div class="swiper-slide"><a href="../assets/img/portfolio/shot-balance-texto.webp?v=2" class="glightbox" data-gallery="balance" title="Redacción automática de los movimientos del día"><img src="../assets/img/portfolio/shot-balance-texto.webp?v=2" alt="Redacción automática de los movimientos del día" loading="lazy"></a></div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+            <p class="detail-note"><i class="bi bi-info-circle"></i> Por confidencialidad, las cifras de las capturas son ficticias y los ejes de los gráficos no muestran valores. Haga clic en una captura para ampliarla.</p>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
+              <h3>Información del proyecto</h3>
+              <ul>
+                <li><strong>Categoría</strong> Automatización · Aplicación web</li>
+                <li><strong>Institución</strong> Banco Central de Honduras</li>
+                <li><strong>Rol</strong> Diseño, desarrollo y mantenimiento</li>
+                <li><strong>Año</strong> 2026</li>
+                <li><strong>Tecnologías</strong> Python, Dash, Plotly, pandas, openpyxl, Outlook (pywin32), Bootstrap</li>
+                <li><strong>Usuarios</strong> Equipo técnico y autoridades del banco</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="row mt-5">
+          <div class="col-lg-12">
+            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
+              <h2>Del correo de la mañana al balance validado</h2>
+              <p>
+                El balance diario del banco central se construye con el balance de prueba contable, los depósitos del Gobierno, las emisiones de bonos, las subastas de letras, los reportos, las facilidades de crédito y el tipo de cambio. Cada insumo llega en un archivo distinto, con su propio formato, y algunos ni siquiera vienen en el correo. El cálculo vivía en un libro de Excel con decenas de hojas encadenadas: copiar un rango en la fila equivocada o no notar una cuenta contable nueva podía mover una cifra que las autoridades leían esa misma mañana.
+              </p>
+              <p>
+                Desarrollé una aplicación web en Python que toma esos archivos, arma los cuatro cuadros del balance (balance del BCH, reservas internacionales, crédito neto al sector público y mercado de dinero), los compara con el libro oficial y redacta los principales movimientos del día. Cada número se puede rastrear hasta el archivo del que salió.
+              </p>
+
+              <div class="features mt-4">
+                <h3>El día a día en cuatro pasos</h3>
+                <div class="row gy-4">
+                  <div class="col-md-6 col-lg-3">
+                    <div class="feature-item">
+                      <i class="bi bi-envelope-arrow-down"></i>
+                      <h4>1. Extraer correo</h4>
+                      <p>Baja los adjuntos del día desde Outlook a una carpeta por fecha.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-3">
+                    <div class="feature-item">
+                      <i class="bi bi-clipboard-check"></i>
+                      <h4>2. Revisar</h4>
+                      <p>Un diagnóstico dice qué archivos llegaron, cuáles faltan y qué cuentas contables son nuevas.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-3">
+                    <div class="feature-item">
+                      <i class="bi bi-pencil-square"></i>
+                      <h4>3. Completar</h4>
+                      <p>Lo que no viene en el correo (el DEG del FMI, qué bono respalda cada subasta) se registra en un solo lugar.</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-lg-3">
+                    <div class="feature-item">
+                      <i class="bi bi-play-circle"></i>
+                      <h4>4. Generar el día</h4>
+                      <p>Valida, deja un respaldo, agrega el día al histórico y recalcula cuadros, texto y controles.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Details Section -->
+
+    <!-- Flow Section -->
+    <section id="flujo" class="flujo section light-background">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>El flujo</h2>
+        <p>Del correo a los cuadros: el mismo mapa que la aplicación muestra en su botón «Ver flujo».</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <p class="flujo-intro">Se lee de izquierda a derecha. Cada archivo del día se guarda en una tabla del sistema; esas tablas alimentan los insumos del libro; los insumos pasan por la hoja puente y los formularios estándar del FMI (1SR y DE-1SF), y de ahí salen los cuatro cuadros, sus salidas y sus controles. <strong>Pase el mouse sobre cualquier caja</strong> (o tóquela en el teléfono) para resaltar todo lo que la alimenta y todo lo que ella alimenta.</p>
+
+        <div class="flujo-leyenda" id="flujo-leyenda"></div>
+        <p class="flujo-ayuda"><i class="bi bi-arrow-left-right"></i> Desplace el diagrama hacia los lados para recorrerlo. Haga clic en una caja para fijar el resaltado.</p>
+        <div class="flujo-mapa">
+          <svg id="flujo-svg" data-flujo="balance" role="img" aria-label="Diagrama del flujo de datos del balance diario, del correo a los cuadros"></svg>
+        </div>
+        
+
+        <div class="row gy-4 mt-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>1</span><h4>Archivos del día</h4><p>Ocho adjuntos del correo y cuatro fuentes externas: el DEG del FMI, el tipo de cambio del API del BCH, la asignación de los repos inversos y el calendario de amortizaciones.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>2</span><h4>Se guarda en</h4><p>Cada archivo se lee una vez y queda como tabla del sistema: el plan analítico histórico, los depósitos del Gobierno, las tenencias de letras y bonos y las entradas diarias.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>3</span><h4>Insumos del libro</h4><p>Las hojas del libro oficial traducidas a Python. Se generan desde el propio Excel con un script, para que nadie las copie a mano.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>4</span><h4>Puente y formularios</h4><p>La hoja puente lleva el balance contable al formato 1SR del FMI y de ahí al panorama del banco central (DE-1SF), con la misma lógica que el libro.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>5</span><h4>Cuadros</h4><p>Balance del BCH, reservas internacionales, crédito neto al sector público y mercado de dinero, más el contraste de las reservas con el FMI.</p></div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="flujo-etapa"><span>6</span><h4>Salidas y control</h4><p>El Excel en formato oficial, el texto de movimientos y los cuadros semanales; y los controles: que el balance cuadre, que los depósitos coincidan y las alertas del día.</p></div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Flow Section -->
+
+    <!-- Modes Section -->
+    <section id="modos" class="portfolio-details section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Dos modos</h2>
+        <p>Una sola dirección para dos públicos: el rol de cada persona decide qué ve al entrar.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-5">
+          <div class="col-lg-6">
+            <a href="../assets/img/portfolio/shot-balance-proceso.webp?v=2" class="glightbox modo-captura" data-gallery="modos" title="Modo técnico: revisión de insumos del día"><img src="../assets/img/portfolio/shot-balance-proceso.webp?v=2" class="img-fluid" alt="Modo técnico" loading="lazy"></a>
+            <div class="portfolio-description">
+              <h2 class="mt-4">Modo técnico</h2>
+              <p>Para el equipo que arma el balance: el estado de cada insumo (correcto, aviso o error), las hojas de apoyo, los cuadros en formato oficial, las alertas y el registro en vivo del proceso. Antes de escribir, el sistema deja un respaldo y registra quién generó cada día.</p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <a href="../assets/img/portfolio/shot-balance-reservas.webp?v=2" class="glightbox modo-captura" data-gallery="modos" title="Tablero: reservas internacionales"><img src="../assets/img/portfolio/shot-balance-reservas.webp?v=2" class="img-fluid" alt="Tablero para las autoridades" loading="lazy"></a>
+            <div class="portfolio-description">
+              <h2 class="mt-4">Tablero para las autoridades</h2>
+              <p>Solo lectura. Cada módulo responde una pregunta («¿cuántas reservas hay y cuántas son utilizables?») y abre con la lectura del día: qué pasó con la cifra principal, qué componentes lo explican y si el movimiento es habitual o de los mayores de los últimos 90 días hábiles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Modes Section -->
+
+    <!-- Decisions Section -->
+    <section id="decisiones" class="portfolio-details section light-background">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Decisiones de diseño</h2>
+        <p>Lo que hace que se pueda confiar en el número.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="portfolio-description">
+          <div class="features">
+            <div class="row gy-4">
+              <div class="col-md-6 col-lg-4">
+                <div class="feature-item">
+                  <i class="bi bi-calculator"></i>
+                  <h4>Explicaciones que cuadran al decimal</h4>
+                  <p>El panel «qué explica la variación del día» solo se muestra si los aportes de los componentes suman exactamente la variación. Si no cuadra, lo dice y enseña los mayores movimientos en su lugar.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="feature-item">
+                  <i class="bi bi-shield-check"></i>
+                  <h4>Solo lectura de verdad</h4>
+                  <p>El tablero no solo oculta los botones: el servidor comprueba el rol en cada acción que escribe, así que una petición armada a mano tampoco genera el día ni guarda tablas.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="feature-item">
+                  <i class="bi bi-diagram-3"></i>
+                  <h4>El libro, traducido y comparado</h4>
+                  <p>Las hojas del libro oficial se extraen del propio Excel. Cada día el resultado se compara con el libro oficial y las diferencias aparecen como alertas.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="feature-item">
+                  <i class="bi bi-lightning-charge"></i>
+                  <h4>Rápido sin gastar de más</h4>
+                  <p>Los cuadros se precalculan al arrancar: cada módulo del tablero se arma en 20 a 35 ms en lugar de unos 9 s. En reposo, el navegador hace 81 % menos consultas al servidor.</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="feature-item">
+                  <i class="bi bi-chat-left-text"></i>
+                  <h4>Texto redactado desde los cuadros</h4>
+                  <p>Los principales movimientos del día se redactan con las cifras de los cuadros y se validan con identidades contables. Lo que no está en los cuadros queda marcado como [COMPLETAR].</p>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="feature-item">
+                  <i class="bi bi-hdd-network"></i>
+                  <h4>Bases compartidas con candado</h4>
+                  <p>Varias personas trabajan sobre la misma carpeta del servidor: un candado impide generar el mismo día dos veces y, si el servidor no responde, la aplicación solo consulta.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="../index.html#portfolio" class="btn-volver"><i class="bi bi-arrow-left"></i> Volver al portafolio</a>
+        </div>
+      </div>
+
+    </section><!-- /Decisions Section -->
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Anthony Sanchez</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/vendor/aos/aos.js"></script>
+  <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="../assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="../assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="../assets/js/i18n.js?v=2"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/flujo.js"></script>
+
+</body>
+
+</html>

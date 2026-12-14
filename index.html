@@ -25,7 +25,7 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/main.css?v=2" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: SnapFolio
@@ -434,7 +434,7 @@
                   <li>Sensibilidad de la mora al alza de las tasas de interés con datos de panel y efectos fijos.</li>
                   <li>Análisis de la rigidez y transmisión de las tasas de interés, con tablero de seguimiento en Power BI.</li>
                   <li>Proyecto de modernización de las estadísticas monetarias, financieras y fiscales del departamento.</li>
-                  <li>Automatización del balance diario del BCH: pipeline ETL en Python, validaciones contables y aplicativo de escritorio.</li>
+                  <li>Automatización del balance diario del BCH: pipeline ETL en Python, validaciones contables, aplicación web con roles y tablero para las autoridades.</li>
                   <li>Repositorio analítico sobre DuckDB y Parquet, y migración a Oracle Exadata con arquitectura Medallion.</li>
                   <li>Herramientas de apoyo a la supervisión que reducen la revisión manual.</li>
                   <li>Marco muestral de la ENIGH 2028 y técnico encargado del diseño muestral, en conjunto con el INE.</li>
@@ -617,14 +617,14 @@
     
                 <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-visualization filter-analytics">
                   <div class="portfolio-wrap">
-                    <img src="assets/img/portfolio/shot-reservas.webp" class="img-fluid shot" alt="Tableros de seguimiento" loading="lazy">
+                    <img src="assets/img/portfolio/shot-reservas.webp?v=2" class="img-fluid shot" alt="Tableros de seguimiento" loading="lazy">
                     <div class="portfolio-info">
                       <div class="content">
                         <span class="category">Tableros</span>
                         <h4>Tableros de seguimiento</h4>
                         <p>Tableros para dar seguimiento a reservas internacionales, tasas de interés y balances bancarios.</p>
                         <div class="portfolio-links">
-                          <a href="assets/img/portfolio/shot-reservas.webp" class="glightbox" title="Tableros de seguimiento" aria-label="Ampliar captura"><i class="bi bi-zoom-in"></i></a>
+                          <a href="assets/img/portfolio/shot-reservas.webp?v=2" class="glightbox" title="Tableros de seguimiento" aria-label="Ampliar captura"><i class="bi bi-zoom-in"></i></a>
                         </div>
                       </div>
                     </div>
@@ -659,15 +659,21 @@
 
                 <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-database filter-automation">
                   <div class="portfolio-wrap">
-                    <img src="assets/img/portfolio/shot-balance.webp" class="img-fluid shot" alt="Pipeline del balance diario" loading="lazy">
+                    <a href="proyectos/balance-diario.html" class="card-link" aria-label="Ver el proyecto Balance diario del BCH"><img src="assets/img/portfolio/shot-balance.webp?v=2" class="img-fluid shot" alt="Tablero del balance diario del BCH" loading="lazy"></a>
                     <div class="portfolio-info">
                       <div class="content">
                         <span class="category">Automatización</span>
-                        <h4>Pipeline del balance diario</h4>
-                        <p>ETL en Python con validaciones contables automáticas y aplicativo de escritorio.</p>
+                        <h4>Balance diario del BCH</h4>
+                        <p>Aplicación web en Python que cada día toma los archivos del correo, arma los cuatro cuadros del balance del banco central, los valida contra el libro oficial, redacta los movimientos del día y los presenta en un tablero para las autoridades.</p>
                         <div class="portfolio-links">
-                          <a href="assets/img/portfolio/shot-balance.webp" class="glightbox" title="Pipeline del balance diario" aria-label="Ampliar captura"><i class="bi bi-zoom-in"></i></a>
+                          <a href="proyectos/balance-diario.html" class="details-link" title="Ver proyecto" aria-label="Ver proyecto"><i class="bi bi-arrow-right"></i></a>
+                          <a href="assets/img/portfolio/shot-balance.webp?v=2" class="glightbox" data-gallery="balance" title="Tablero para las autoridades: resumen del día" aria-label="Ver capturas"><i class="bi bi-images"></i></a>
+                          <a href="assets/img/portfolio/shot-balance-reservas.webp?v=2" class="glightbox d-none" data-gallery="balance" title="Tablero: reservas internacionales"></a>
+                          <a href="assets/img/portfolio/shot-balance-proceso.webp?v=2" class="glightbox d-none" data-gallery="balance" title="Modo técnico: revisión de insumos del día"></a>
+                          <a href="assets/img/portfolio/shot-balance-cuadro1.webp?v=2" class="glightbox d-none" data-gallery="balance" title="Modo técnico: cuadro 1 en formato oficial"></a>
+                          <a href="assets/img/portfolio/shot-balance-texto.webp?v=2" class="glightbox d-none" data-gallery="balance" title="Redacción automática de los movimientos del día"></a>
                         </div>
+                        <a href="proyectos/balance-diario.html" class="ver-proyecto">Ver el proyecto y su flujo <i class="bi bi-arrow-right"></i></a>
                       </div>
                     </div>
                   </div>
@@ -727,15 +733,21 @@
 
                 <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-database filter-visualization filter-automation filter-analytics">
                   <div class="portfolio-wrap">
-                    <img src="assets/img/portfolio/shot-consultas.webp" class="img-fluid shot" alt="Sistema de consulta de datos" loading="lazy">
+                    <a href="proyectos/sistema-consultas.html" class="card-link" aria-label="Ver el proyecto Sistema de Consultas del BCH"><img src="assets/img/portfolio/shot-consultas.webp?v=2" class="img-fluid shot" alt="Sistema de Consultas del BCH" loading="lazy"></a>
                     <div class="portfolio-info">
                       <div class="content">
-                        <span class="category">Automatización</span>
-                        <h4>Sistema de consulta de datos</h4>
-                        <p>Aplicación de escritorio para consultar información económica y financiera sin programar.</p>
+                        <span class="category">Bases de datos</span>
+                        <h4>Sistema de Consultas del BCH</h4>
+                        <p>Aplicación web sobre DuckDB y Parquet para consultar balances bancarios, indicadores financieros, alertas de cumplimiento, la central de riesgos y series macroeconómicas sin programar, con SQL libre para quien lo necesite.</p>
                         <div class="portfolio-links">
-                          <a href="assets/img/portfolio/shot-consultas.webp" class="glightbox" title="Sistema de consulta de datos" aria-label="Ampliar captura"><i class="bi bi-zoom-in"></i></a>
+                          <a href="proyectos/sistema-consultas.html" class="details-link" title="Ver proyecto" aria-label="Ver proyecto"><i class="bi bi-arrow-right"></i></a>
+                          <a href="assets/img/portfolio/shot-consultas.webp?v=2" class="glightbox" data-gallery="consultas" title="Indicadores financieros: evolución y perfil por banco" aria-label="Ver capturas"><i class="bi bi-images"></i></a>
+                          <a href="assets/img/portfolio/shot-consultas-inicio.webp?v=2" class="glightbox d-none" data-gallery="consultas" title="Inicio: cada módulo responde una pregunta"></a>
+                          <a href="assets/img/portfolio/shot-consultas-alertas.webp?v=2" class="glightbox d-none" data-gallery="consultas" title="Alertas de cumplimiento por banco"></a>
+                          <a href="assets/img/portfolio/shot-consultas-balances.webp?v=2" class="glightbox d-none" data-gallery="consultas" title="Balances: consulta rápida de cuentas"></a>
+                          <a href="assets/img/portfolio/shot-consultas-sql.webp?v=2" class="glightbox d-none" data-gallery="consultas" title="SQL libre sobre las tablas del sistema"></a>
                         </div>
+                        <a href="proyectos/sistema-consultas.html" class="ver-proyecto">Ver el proyecto y su flujo <i class="bi bi-arrow-right"></i></a>
                       </div>
                     </div>
                   </div>
@@ -982,7 +994,7 @@
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/i18n.js?v=2"></script>
   <script src="assets/js/main.js"></script>
 
 </body>
